@@ -6,7 +6,7 @@ This repository distributes MyBoard releases. It holds the files of the web app 
 
 ## Use it
 
-- **Web:** WEB_URL. Chrome or Edge on a desktop.
+- **Web:** https://myboard-nu.vercel.app (Chrome or Edge on a desktop).
 - **Windows 11 (64-bit):** download the installer from [Releases](../../releases).
 
 ## Windows installer
