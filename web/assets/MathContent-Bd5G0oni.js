@@ -1,0 +1,1 @@
+import{r as e,t}from"./index-CxfNn-CM.js";var n=e();function r(e){try{return t(e||`\\placeholder{}`)}catch{return null}}function i({latex:e}){let t=r(e);return t===null?(0,n.jsx)(`span`,{children:`Invalid expression`}):(0,n.jsx)(`span`,{dangerouslySetInnerHTML:{__html:t}})}export{i as default};
